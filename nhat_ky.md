@@ -7,7 +7,7 @@ Mỗi lượt gửi yêu cầu cho agent (phần A, B, C) ghi một dòng; cột
 | 1 | A | `6805d92` | Auto | `src/filters.js` | tests 14, pass 7, fail 7 | Giữ | Diff chỉ sửa thân hàm `filterByStatus` trong `src/filters.js`; 3 test phần A và 4 test cũ qua (`npm test`: tests 14, pass 7, fail 7); chạy `node -e` kiểm tra `' Done '`, `null`, `123`, `done: 'false'`, `done: 1`, mảng trả về mới hoàn toàn đều đúng. |
 | 2 | B | `b1b0d22` | Auto | `src/report.js` | tests 14, pass 9, fail 5 | Giữ | Diff chỉ sửa thân hàm `countOverdueByAssignee` trong `src/report.js`; 2 test phần B, 3 test phần A và 4 test cũ qua (`npm test`: tests 14, pass 9, fail 5); chạy `node -e` kiểm tra `00:30 ngày 08/12`, `TZ=UTC`, `TZ=America/Los_Angeles`, `new Date('invalid')`, `'2026-12-08'`, `done: 'false'`, `done: 1`, `assignee` thừa khoảng trắng/trống đều đúng. |
 | 3 | C | `7d1a3e7` | Auto | `src/tasks.js` | tests 14, pass 12, fail 2 | Giữ | Diff chỉ sửa thân hàm `renameTask` trong `src/tasks.js`; 3 test phần C, phần A, B và test cũ qua (`npm test`: tests 14, pass 12, fail 2); chạy `node -e` kiểm tra `'   '`, `123`, `null`, chuỗi 61 ký tự, chuỗi 60 ký tự kèm khoảng trắng, mã `'T99'` và danh sách gốc không đổi đều đúng. |
-
+| - | D | `d209003` | Không dùng agent | `src/tabs.js` | tests 14, pass 14, fail 0 | Giữ | Tự cài đặt `renderTabs` trong `src/tabs.js`; chạy `node --test` đạt 14/14 test. |
 ## Yêu cầu đã gửi
 
 Chép nguyên văn từng yêu cầu đã gửi cho agent, mỗi lượt một mục `### Lượt n`.
